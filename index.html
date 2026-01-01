@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Free Link Bypass</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+<body style="text-align:center;font-family:arial">
+
+  <h2>Free Link Bypass Tool</h2>
+
+  <input type="text" id="link" placeholder="Paste short link here"
+  style="width:90%;padding:10px"><br><br>
+
+  <button onclick="bypass()" style="padding:10px 20px">
+    Bypass Link
+  </button>
+
+  <script>
+    function bypass(){
+      let url = document.getElementById("link").value;
+      if(url.startsWith("http")){
+        window.open(url,"_blank");
+      }else{
+        alert("Please enter valid link");
+      }
+    }
+  </script>
+
+</body>
+</html>
